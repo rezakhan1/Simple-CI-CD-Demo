@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/cicd-demo/obj
+/cicd-demo/bin/Debug/net11.0
+/cicd-demoTest/obj
+/cicd-demoTest/bin/Debug/net11.0

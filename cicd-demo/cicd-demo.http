@@ -1,0 +1,11 @@
+@cicd_demo_HostAddress = http://localhost:5211
+
+GET {{cicd_demo_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{cicd_demo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
